@@ -30,9 +30,9 @@ One static page of hand-written HTML and a single stylesheet. No framework, no b
 
 ## Data
 
-Champion names, professional records and reign start dates come from the Wikipedia article [List of current world boxing champions](https://en.wikipedia.org/wiki/List_of_current_world_boxing_champions), snapshot **2026-12-09**.
+Champion names, professional records and reign start dates come from the Wikipedia article [List of current world boxing champions](https://en.wikipedia.org/wiki/List_of_current_world_boxing_champions), current as of **2026-12-09**.
 
-This is a static snapshot — it does not update itself. Records are in the form `wins–losses–draws (no contests) (knockout wins)`; the snapshot value is reproduced as published by Wikipedia.
+This is a static page and does not update itself. Records are in the form `wins–losses–draws (no contests) (knockout wins)`; each figure is reproduced as published by Wikipedia.
 
 ## Run locally
 
