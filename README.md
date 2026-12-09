@@ -2,6 +2,8 @@
 
 A minimal, black-and-white reference for the **current male world boxing champions** — all 18 weight divisions, five titles each: **WBA · WBC · WBO · IBF · The Ring**.
 
+**Live site:** https://nattapongsindhu.github.io/box-rank/
+
 ![HTML](https://img.shields.io/badge/HTML-100%25-000000?style=flat-square)
 ![CSS](https://img.shields.io/badge/CSS-100%25-000000?style=flat-square)
 ![No JavaScript](https://img.shields.io/badge/JavaScript-0%25-000000?style=flat-square)
