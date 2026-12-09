@@ -138,6 +138,8 @@ main { max-width: 1080px; margin: 0 auto; }
 .division { font-weight: 600; letter-spacing: -0.01em; }
 
 .weight {
+  display: block;
+  margin-top: 2px;
   font-size: 11.5px;
   letter-spacing: 0.02em;
   color: var(--muted);
