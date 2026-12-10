@@ -12,7 +12,7 @@ A minimal, black-and-white reference for the **current male world boxing champio
 
 ## What it is
 
-Five static pages of hand-written HTML and a single stylesheet. No framework, no bundler, no JavaScript, no tracking. Black on white, hairline rules, one typeface.
+Six static pages of hand-written HTML and a single stylesheet. No framework, no bundler, no JavaScript, no tracking. Black on white, hairline rules, one typeface.
 
 - **Divisions** run heavyweight down to minimumweight, numbered 1–18 from the lightest class, each with its weight limit beneath the name: `4. Super flyweight` / `(115 lb/52.2 kg)`.
 - **Columns** follow the sanctioning bodies: `WBA`, `WBC`, `WBO`, `IBF`, `The Ring`.
@@ -27,8 +27,9 @@ Five static pages of hand-written HTML and a single stylesheet. No framework, no
 | `index.html` | The rankings table |
 | `about.html` | What the page is, data source and disclaimer |
 | `cat.html` | Oleksandr Usyk, Carlos Adames and Isaac Cruz profiles and full fight records |
-| `wolf.html` | Thanongsak Simsri profile and full fight record |
+| `fish.html` | David Morrell profile and full fight record |
 | `tiger.html` | Sirayakorn Chamjaiharn profile, record and belt path |
+| `wolf.html` | Thanongsak Simsri profile and full fight record |
 | `assets/style.css` | All styling, including the mobile card layout |
 
 ## Data
@@ -37,7 +38,7 @@ Champion names, professional records and reign start dates come from the Wikiped
 
 The site is static and does not update itself. Records are in the form `wins–losses–draws (no contests) (knockout wins)`; each figure is reproduced as published by Wikipedia.
 
-The Cat, Wolf and Tiger tabs list fight-by-fight professional records from Wikipedia; the Wolf and Tiger pages also draw on WBA Asia. Rows marked **Projected** are belt-path estimates, not scheduled bouts or opponents.
+The Cat, Fish, Wolf and Tiger tabs list fight-by-fight professional records from Wikipedia; the Wolf and Tiger pages also draw on WBA Asia. Rows marked **Projected** are belt-path estimates, not scheduled bouts or opponents.
 
 ## Run locally
 
