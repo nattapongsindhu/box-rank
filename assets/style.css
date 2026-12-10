@@ -186,6 +186,7 @@ main { max-width: 1080px; margin: 0 auto; }
 /* profiles */
 .profile { padding: 36px 0 26px; }
 .profile h1 { margin: 0 0 6px; font-size: clamp(28px, 4vw, 38px); letter-spacing: -0.03em; line-height: 1.1; }
+.alias { font-size: 0.55em; font-weight: 400; letter-spacing: 0; color: var(--muted); white-space: nowrap; }
 .profile-meta { margin: 0 0 26px; color: var(--muted); font-size: 14px; }
 
 .fight-wrap { overflow-x: auto; margin: 0 0 14px; -webkit-overflow-scrolling: touch; }
