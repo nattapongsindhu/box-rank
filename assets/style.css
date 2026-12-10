@@ -186,7 +186,10 @@ main { max-width: 1080px; margin: 0 auto; }
 /* profiles */
 .profile { padding: 36px 0 26px; }
 .profile h1 { margin: 0 0 6px; font-size: clamp(28px, 4vw, 38px); letter-spacing: -0.03em; line-height: 1.1; }
-.profile-meta { margin: 0 0 26px; color: var(--muted); font-size: 14px; }
+.profile-meta { margin: 0 0 10px; color: var(--muted); font-size: 14px; }
+
+.next { margin: 0 0 26px; font-size: 13px; }
+.next span { display: inline-block; margin-right: 8px; font-size: 9.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
 
 .fight-wrap { overflow-x: auto; margin: 0 0 14px; -webkit-overflow-scrolling: touch; }
 
