@@ -215,7 +215,8 @@ main { max-width: 1080px; margin: 0 auto; }
 .fight-table tbody tr:hover { background: var(--wash); }
 .fight-table td:first-child { color: var(--muted); font-variant-numeric: tabular-nums; }
 .fight-table .res-win { font-weight: 600; }
-.fight-table .res-loss { font-weight: 600; }
+.fight-table .res-loss { color: #d40000; font-weight: 600; }
+.fight-table .res-draw { color: #7b1fa2; font-weight: 600; }
 .fight-table .loss-mark { color: #d40000; }
 .fight-table .res-next { color: var(--muted); }
 .fight-table .note { color: var(--muted); }
@@ -301,6 +302,9 @@ main { max-width: 1080px; margin: 0 auto; }
     --line-strong: #f2f2f2;
     --wash: #151515;
   }
+
+  .fight-table .res-loss { color: #ff5a5a; }
+  .fight-table .res-draw { color: #c792ea; }
 }
 
 @media (prefers-reduced-motion: reduce) {
